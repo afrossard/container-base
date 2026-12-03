@@ -24,7 +24,7 @@ jobs:
       # landing in the Security tab, which is what makes the check gate merges.
       - uses: zizmorcore/zizmor-action@bd12b495c90993a4301c73398142281a61499af3 # v0.9.0
         with:
-          version: 1.32.0
+          version: 1.33.1
           min-severity: high
           advanced-security: false
           annotations: true
