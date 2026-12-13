@@ -98,8 +98,9 @@ exec_in() {
 
   run exec_in agent-bringup
   [ "$status" -eq 0 ]
-  # Regression (issue #233): docker-init.sh greps /proc/modules, which only
-  # msb's guest kernel lacks, so CI's agent suite can't catch this leaking.
+  # Regression (issue #233): docker-init.sh probes /proc/modules, which only
+  # msb's guest kernel lacks, so CI's agent suite can't catch a "grep:" line
+  # leaking. The feature silences the probe since 4.1.4 (devcontainers/features#1770).
   [[ "$output" != *"grep:"* ]]
 
   run exec_in docker info
