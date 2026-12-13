@@ -1,5 +1,13 @@
 # Changelog
 
+## [5.2.1](https://github.com/afrossard/container-base/compare/5.2.0...5.2.1) (2026-12-13)
+
+
+### Bug Fixes
+
+* **deps:** update ghcr.io/devcontainers/features/common-utils docker tag to v2.7.2 ([#294](https://github.com/afrossard/container-base/issues/294)) ([ad3cdd9](https://github.com/afrossard/container-base/commit/ad3cdd9025c0f948f712d7f032f14cccc72d8b60))
+* **deps:** update ghcr.io/devcontainers/features/docker-in-docker docker tag to v4.1.4 ([#310](https://github.com/afrossard/container-base/issues/310)) ([d2d69b9](https://github.com/afrossard/container-base/commit/d2d69b9721687082c8b520da8828a97ae561d3a1))
+
 ## [5.2.0](https://github.com/afrossard/container-base/compare/5.1.1...5.2.0) (2026-11-16)
 
 
